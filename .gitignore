@@ -1,0 +1,16 @@
+# Colcon build directories
+build/
+install/
+log/
+
+# Backup files
+*.ros1_backup
+*~
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
